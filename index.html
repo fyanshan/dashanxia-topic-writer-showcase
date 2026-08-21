@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="大珊侠-选题撰稿员：把选题和参考素材，变成可审阅的内容初稿。" />
+    <title>大珊侠-选题撰稿员｜Agent 展示页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="回到首页">
+          <span class="brand-mark">大</span>
+          <span>大珊侠 / AGENT SHOWCASE</span>
+        </a>
+        <nav class="nav" aria-label="页面导航">
+          <a href="#flow">工作流程</a>
+          <a href="#demo">模拟体验</a>
+          <a href="#boundaries">能力边界</a>
+        </nav>
+        <span class="demo-pill"><span class="status-dot"></span>公开演示</span>
+      </header>
+
+      <main id="top">
+        <section class="hero section-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">CONTENT WORKFLOW AGENT / 01</p>
+            <h1>把一个选题，<br /><em>变成一篇可审阅的初稿。</em></h1>
+            <p class="hero-lead">
+              大珊侠-选题撰稿员，接收选题和参考素材，提炼观点、生成大纲、撰写初稿、创建飞书文档；收到“定稿”后，再归档到 Obsidian 草稿库。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#demo">开始模拟体验 <span>↗</span></a>
+              <a class="button button-quiet" href="#manual">查看使用说明</a>
+            </div>
+            <p class="safe-note"><span>◉</span> 本页是公开演示，不连接真实 Agent，不调用任何外部 API。</p>
+          </div>
+          <div class="hero-card" aria-label="Agent 状态卡片">
+            <div class="card-topline"><span>AGENT STATUS</span><span class="live-label">● DEMO MODE</span></div>
+            <div class="agent-avatar">选</div>
+            <h2>选题撰稿员</h2>
+            <p>从素材到初稿的内容工作流</p>
+            <div class="metric-row">
+              <div><strong>02</strong><span>人工确认点</span></div>
+              <div><strong>04</strong><span>主要输出</span></div>
+              <div><strong>00</strong><span>外部 API</span></div>
+            </div>
+            <div class="card-footer"><span class="mini-dot"></span>流程可暂停 · 结果可复核</div>
+          </div>
+        </section>
+
+        <section class="intro-strip section-grid">
+          <p class="eyebrow">WHY IT EXISTS</p>
+          <div>
+            <h2>把重复劳动交给流程，<br />把关键判断留给人。</h2>
+            <p>它不追求“一句话生成成稿”，而是把素材处理、结构确认、写作和归档拆开。每一步都有交付物，也都有可以暂停的地方。</p>
+          </div>
+          <div class="stat-stack">
+            <div><strong>60–120<span> min</span></strong><small>原来从素材到草稿的人工时间</small></div>
+            <div><strong>15–40<span> min</span></strong><small>流程自动处理的预计时间</small></div>
+          </div>
+        </section>
+
+        <section id="flow" class="content-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">HOW IT WORKS / 02</p><h2>四步，从输入走到归档</h2></div>
+            <p>真实运行时，Agent 会在第 2 步和第 4 步等待人工确认。</p>
+          </div>
+          <div class="flow-grid">
+            <article class="flow-card"><span class="flow-number">01</span><h3>接收素材</h3><p>输入选题、文章链接、飞书文档、截图、文字或本地文件。</p><span class="flow-tag">INPUT</span></article>
+            <article class="flow-card pause-card"><span class="flow-number">02</span><h3>提炼并确认大纲</h3><p>判断选题、分级素材、生成结构。等待用户回复“OK”。</p><span class="flow-tag">HUMAN CHECK</span></article>
+            <article class="flow-card"><span class="flow-number">03</span><h3>生成飞书初稿</h3><p>按照确认后的大纲完成初稿，并创建为可审阅的飞书文档。</p><span class="flow-tag">DRAFT</span></article>
+            <article class="flow-card pause-card"><span class="flow-number">04</span><h3>定稿后归档</h3><p>人工审核后发送“定稿”，最终版本进入 Obsidian 草稿库。</p><span class="flow-tag">ARCHIVE</span></article>
+          </div>
+        </section>
+
+        <section id="demo" class="demo-section content-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">TRY THE FLOW / 03</p><h2>点击体验一次“模拟撰稿”</h2></div>
+            <p>这是脱敏的预置案例。所有回复均由本地 JavaScript 模拟生成。</p>
+          </div>
+          <div class="demo-window">
+            <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>大珊侠-选题撰稿员 / 演示会话</span><span class="window-status">LOCAL ONLY</span></div>
+            <div class="demo-layout">
+              <aside class="demo-sidebar">
+                <p class="sidebar-label">DEMO SCENARIO</p>
+                <button class="scenario active" type="button"><span class="scenario-icon">✦</span><span><strong>AI 工作流</strong><small>选题 → 初稿</small></span></button>
+                <div class="sidebar-rule"></div>
+                <p class="sidebar-label">STAGES</p>
+                <ol class="stage-list" id="stageList">
+                  <li class="current"><span>1</span>接收输入</li>
+                  <li><span>2</span>提炼大纲</li>
+                  <li><span>3</span>生成初稿</li>
+                  <li><span>4</span>定稿归档</li>
+                </ol>
+                <div class="sidebar-bottom">演示模式<br /><span>不会读取你的数据</span></div>
+              </aside>
+              <div class="demo-main">
+                <div class="chat-head"><div class="chat-avatar">选</div><div><strong>选题撰稿员</strong><span>内容初稿助手 · 模拟在线</span></div><span class="chat-lock">▣ 本地演示</span></div>
+                <div class="chat-body" id="chatBody" aria-live="polite">
+                  <div class="welcome-state" id="welcomeState">
+                    <div class="welcome-icon">✦</div>
+                    <h3>准备好把选题交给我了吗？</h3>
+                    <p>点击下方按钮，查看一次从“选题和素材”到“定稿归档”的完整模拟流程。</p>
+                    <button class="button button-primary" id="startDemo" type="button">开始体验 <span>→</span></button>
+                  </div>
+                </div>
+                <div class="chat-composer"><span>演示内容由本地预置，不会发送到服务器</span><button id="nextDemo" class="next-button" type="button" disabled>继续 <span>→</span></button></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section two-col-section">
+          <div>
+            <p class="eyebrow">INPUT / OUTPUT / 04</p>
+            <h2>你需要给它什么？</h2>
+            <div class="input-list">
+              <div><span>01</span><div><h3>一个明确选题</h3><p>主题、问题、现象或一句话写作需求。</p></div></div>
+              <div><span>02</span><div><h3>至少一份参考素材</h3><p>文章链接、飞书文档、截图、粘贴文字或本地文件。</p></div></div>
+              <div><span>03</span><div><h3>必要时指定搜索范围</h3><p>如果需要补充资料，请明确告诉它可以搜索哪个文件夹。</p></div></div>
+            </div>
+          </div>
+          <div class="output-card">
+            <p class="eyebrow">OUTPUT PREVIEW</p>
+            <div class="output-row"><span class="output-icon">◎</span><div><strong>素材摘要</strong><small>核心观点、来源、待验证内容</small></div></div>
+            <div class="output-row"><span class="output-icon">≡</span><div><strong>文章大纲</strong><small>结构、篇幅、重点和素材覆盖</small></div></div>
+            <div class="output-row"><span class="output-icon">✎</span><div><strong>飞书初稿</strong><small>等待人工审核和修改</small></div></div>
+            <div class="output-row"><span class="output-icon">↓</span><div><strong>Markdown 草稿</strong><small>收到“定稿”后归档</small></div></div>
+          </div>
+        </section>
+
+        <section id="boundaries" class="boundary-section content-section">
+          <div class="section-heading"><div><p class="eyebrow">BOUNDARIES / 05</p><h2>它能做什么，也明确不做什么</h2></div><p>好的 Agent 不只展示能力，也把边界写清楚。</p></div>
+          <div class="boundary-grid">
+            <div class="boundary-column can"><h3><span>✓</span> 它可以</h3><ul><li>提炼参考素材和核心观点</li><li>判断选题与目标读者的匹配度</li><li>生成文章大纲和内容初稿</li><li>根据确认后的大纲创建飞书草稿</li><li>在收到“定稿”后整理为 Markdown</li></ul></div>
+            <div class="boundary-column cannot"><h3><span>×</span> 它不会</h3><ul><li>自动发布文章</li><li>跳过“OK”直接写初稿</li><li>跳过“定稿”直接归档</li><li>编造打不开的素材、数据或事实</li><li>删除用户素材、配图或已有草稿</li></ul></div>
+          </div>
+          <div class="human-loop"><span class="human-icon">人</span><div><strong>关键判断始终由人保留</strong><p>大纲确认、初稿终审、定稿归档，三处都可以暂停和介入。</p></div><span class="human-arrow">人 → Agent → 人 → Agent</span></div>
+        </section>
+
+        <section id="manual" class="manual-section content-section">
+          <div class="section-heading"><div><p class="eyebrow">QUICK START / 06</p><h2>三句话开始使用</h2></div></div>
+          <div class="command-list">
+            <div class="command-item"><span>01</span><div><h3>开始</h3><code>开始撰稿。这里是选题和参考素材，请先生成大纲。</code></div><button class="copy-button" data-copy="开始撰稿。这里是选题和参考素材，请先生成大纲。" type="button">复制</button></div>
+            <div class="command-item"><span>02</span><div><h3>确认大纲</h3><code>OK，按照这个大纲继续写初稿，并创建为飞书文档。</code></div><button class="copy-button" data-copy="OK，按照这个大纲继续写初稿，并创建为飞书文档。" type="button">复制</button></div>
+            <div class="command-item"><span>03</span><div><h3>确认归档</h3><code>我已经审核完成，定稿，请将最终版本保存到 Obsidian 草稿文件夹。</code></div><button class="copy-button" data-copy="我已经审核完成，定稿，请将最终版本保存到 Obsidian 草稿文件夹。" type="button">复制</button></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer"><div><span class="brand-mark small">大</span> 大珊侠-选题撰稿员</div><p>公开展示页 · Demo only · 不连接真实 Agent</p><a href="#top">回到顶部 ↑</a></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
